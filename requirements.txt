@@ -1,0 +1,10 @@
+streamlit
+transformers
+open_clip_torch
+sentence-transformers
+scikit-learn
+pandas
+pyarrow
+pillow
+joblib
+numpy
