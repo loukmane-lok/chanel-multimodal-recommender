@@ -1,4 +1,5 @@
 # Chanel multimodal product recommender
+Helps customers find the Chanel products they want from a photo, a description, or both. Faster discovery, similar-item suggestions when a product is out of stock, no manual tagging. Prototype web app on 900 products.
 
 M2 Big Data (Paris 8). Content-based recommender on the HF dataset `DBQ/Chanel.Product.prices.Germany`. `category2_code` is displayed only, never used in retrieval.
 
